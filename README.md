@@ -37,7 +37,7 @@ In India, local artisans often struggle to reach wider audiences due to lack of 
 | Category | Technology |
 |-----------|-------------|
 | **Frontend** | HTML, CSS, JavaScript |
-| **Styling Framework** | Tailwind CSS / Custom CSS |
+| **Styling Framework** | Custom CSS |
 | **Icons & Fonts** | Font Awesome, Google Fonts |
 | **Tools Used** | VS Code, Git & GitHub |
 | **Hosting (Optional)** | GitHub Pages / Netlify |
