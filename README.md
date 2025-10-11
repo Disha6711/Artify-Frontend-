@@ -67,9 +67,13 @@ In India, local artisans often struggle to reach wider audiences due to lack of 
 
 ---
 
-## 💻 Getting Started
+## 📫 Get Involved
 
-1. Clone this repository  
-   ```bash
-   git clone https://github.com/your-username/Artify.git
+If you’re passionate about supporting local artisans or want to contribute to open-source e-commerce innovation, feel free to:
+
+⭐ Star this repository
+
+🍴 Fork it and contribute
+
+🐛 Report issues or suggest features
 
