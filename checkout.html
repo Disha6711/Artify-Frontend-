@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artify</title>
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="header">
+        <a href="#"><img src="images/logo.png" alt="" class="logo"></a>
+        <div>
+            <ul id="navbar">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <a href="#" id="closes"><i class="fa-solid fa-xmark"></i></a>       
+            </ul>
+        </div>
+        <div class="header-right">
+           <!-- <a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+           <a href="wishlist.html"><i class="fa-regular fa-heart"></i></a> -->
+           <a href="user.html"><i class="fa-regular fa-user"></i></a>
+           <a href="cart.html"><i class="fa-solid fa-cart-shopping" ></i></a>
+        </div>
+        <div id="mobile">
+           <i id="bar" class="fas fa-outdent"></i>
+        </div>
+   </section>
+
+    <div class="container">
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <h1>Checkout</h1>
+                <div class="steps">
+                    <div class="step active">
+                        <div class="step-number">1</div>
+                        <div class="step-text">Information</div>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-text">Shipping</div>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-text">Payment</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkout-content">
+                <div class="checkout-form">
+                    <form id="checkout-form">
+                        <div class="form-section">
+                            <h2>Contact Information</h2>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="error-message" id="email-error"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <div class="error-message" id="phone-error"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Shipping Address</h2>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" name="firstName" required>
+                                    <div class="error-message" id="first-name-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" name="lastName" required>
+                                    <div class="error-message" id="last-name-error"></div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <input type="text" id="address" name="address" required>
+                                <div class="error-message" id="address-error"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="apartment">Apartment, suite, etc. (optional)</label>
+                                <input type="text" id="apartment" name="apartment">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input type="text" id="city" name="city" required>
+                                    <div class="error-message" id="city-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="country">Country</label>
+                                    <select id="country" name="country" required>
+                                        <option value="">Select Country</option>
+                                        <option value="US">United States</option>
+                                        <option value="IN">India</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="AU">Australia</option>
+                                    </select>
+                                    <div class="error-message" id="country-error"></div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="state">State/Province</label>
+                                    <input type="text" id="state" name="state" required>
+                                    <div class="error-message" id="state-error"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip">ZIP/Postal Code</label>
+                                    <input type="text" id="zip" name="zip" required>
+                                    <div class="error-message" id="zip-error"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Payment Method</h2>
+                            <div class="payment-methods">
+                                <div class="payment-method">
+                                    <input type="radio" id="credit-card" name="paymentMethod" value="credit-card" checked>
+                                    <label for="credit-card">
+                                        <div class="payment-icon credit-card-icon"></div>
+                                        Credit Card
+                                    </label>
+                                </div>
+                                <div class="payment-method">
+                                    <input type="radio" id="paypal" name="paymentMethod" value="paypal">
+                                    <label for="paypal">
+                                        <div class="payment-icon paypal-icon"></div>
+                                        PayPal
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div id="credit-card-details">
+                                <div class="form-group">
+                                    <label for="card-number">Card Number</label>
+                                    <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456">
+                                    <div class="error-message" id="card-number-error"></div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="expiry-date">Expiry Date</label>
+                                        <input type="text" id="expiry-date" name="expiryDate" placeholder="MM/YY">
+                                        <div class="error-message" id="expiry-date-error"></div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">CVV</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123">
+                                        <div class="error-message" id="cvv-error"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Place Order</button>
+                            <a href="cart.html" class="btn-secondary">Return to Cart</a>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    <div class="order-items">
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="images/product1.png" alt="Product 1">
+                            </div>
+                            <div class="item-details">
+                                <div class="item-name">Wooden Jewellery Box</div>
+                                <div class="item-quantity">Qty: 1</div>
+                            </div>
+                            <div class="item-price">₹299</div>
+                        </div>
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="images/product6.png" alt="Product 2">
+                            </div>
+                            <div class="item-details">
+                                <div class="item-name">Feng Shui Elephant Showpiece</div>
+                                <div class="item-quantity">Qty: 1</div>
+                            </div>
+                            <div class="item-price">₹999</div>
+                        </div>
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="images/product7.png" alt="Product 2">
+                            </div>
+                            <div class="item-details">
+                                <div class="item-name">Artful Oryx Sculpture</div>
+                                <div class="item-quantity">Qty: 1</div>
+                            </div>
+                            <div class="item-price">₹599</div>
+                        </div>
+                    </div>
+                    <div class="order-totals">
+                        <div class="order-subtotal">
+                            <span>Subtotal</span>
+                            <span>₹1897</span>
+                        </div>
+                        <div class="order-shipping">
+                            <span>Shipping</span>
+                            <span>₹99</span>
+                        </div>
+                        <div class="order-total">
+                            <span>Total</span>
+                            <span>₹1996</span>
+                        </div>
+                    </div>
+                    <div class="promo-code">
+                        <input type="text" id="promo-code" placeholder="Promo Code">
+                        <button id="apply-promo">Apply</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="images/logo.png" alt="" style="margin:0; padding-bottom:10px;">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 562 Wellington road, Street 32, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365 /(+91) 01 2345 6789 </p>
+            <p><strong>Hours:</strong>10:00 - 18:00, Mon - Sat</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play </p>
+            <div class="row">
+                <img src="images/pay/app.jpg" alt="">
+                <img src="images/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="images/pay/pay.png" alt="">
+        </div>
+        <br>
+        <div class="copyright">
+            <p>&copy; 2025 Artify. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
