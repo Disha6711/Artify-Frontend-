@@ -1,6 +1,11 @@
 # Artify-Frontend-
+ 
+#  Artify – Celebrating Indian Handicrafts Online
 
-**Artify** is an e-commerce web platform designed to empower local Indian artisans by connecting them directly with global buyers. The platform provides a modern, elegant, and user-friendly experience for discovering and purchasing handmade crafts, traditional art pieces, and eco-friendly home décor from across India.
+**Artify** is a **frontend e-commerce web platform** built to showcase and promote Indian handmade artisans and traditional crafts.  
+This project focuses on creating an elegant, responsive, and interactive **user interface** that provides a smooth online shopping experience.  
+
+It has been developed as part of the **Smart India Hackathon (SIH)** problem statement to support Indian artisans and bring their craftsmanship to the global digital marketplace.
 
 ---
 # Problem Statement (SIH Context)
@@ -9,14 +14,50 @@ Summary: To develop an exclusive e-commerce platform for artisans to sell their 
 Objective: To promote the Indian handicraft industry globally?
 
 ---
+
 # Solution
 In India, local artisans often struggle to reach wider audiences due to lack of visibility, marketing, and fair pricing mechanisms. 
  **Artify** bridges this gap by creating a digital marketplace that highlights authentic Indian handicrafts and ensures artisans receive the recognition and compensation they deserve.
+ 
+---
+
+## 🌿 Key Features
+
+- 🛍️ **Curated Product Listings** – Explore unique handmade artifacts and traditional crafts.  
+- 💳 **Modern UI Design** – Clean layout and interactive product cards.  
+- ❤️ **Wishlist & Favorites (UI)** – Designed for future integration with user accounts.  
+- 🔍 **Smart Search & Filters (Prototype)** – UI elements ready for backend connectivity.  
+- 🧵 **Artisan Story Section** – Learn the story behind every creation.  
+- 📱 **Responsive Design** – Fully optimized for mobile and desktop.  
 
 ---
 
-# TechStack
-Frontend : HTML, CSS and JavaScript
+## 🛠️ Tech Stack (Frontend Only)
+
+| Category | Technology |
+|-----------|-------------|
+| **Frontend** | HTML, CSS, JavaScript |
+| **Styling Framework** | Tailwind CSS / Custom CSS |
+| **Icons & Fonts** | Font Awesome, Google Fonts |
+| **Tools Used** | VS Code, Git & GitHub |
+| **Hosting (Optional)** | GitHub Pages / Netlify |
+
+---
+
+## 📚 Project Type
+
+> 🧩 **Frontend-Only Project** – This version focuses on UI/UX design and layout of the Artify platform.  
+> 🔜 Future versions will include backend integration (Node.js, Express, MongoDB).
+
+---
+
+## 🚀 Future Enhancements
+
+- 🧭 AI-based product recommendation system  
+- 🪙 Blockchain-enabled artisan authentication  
+- 📦 Real-time order tracking & logistics integration  
+- 🌍 Multilingual support for regional inclusivity  
+- 🧰 Full-stack conversion with database connectivity  
 
 ---
 
@@ -25,3 +66,10 @@ Frontend : HTML, CSS and JavaScript
 > *To preserve India’s rich cultural heritage by empowering artisans through technology and bringing their handcrafted creations to the global stage.*
 
 ---
+
+## 💻 Getting Started
+
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/your-username/Artify.git
+
